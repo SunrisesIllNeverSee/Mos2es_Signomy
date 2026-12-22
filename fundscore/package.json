@@ -21,7 +21,7 @@
   "author": "SunrisesIllNeverSee",
   "license": "MIT",
   "dependencies": {
-    "js-yaml": "^4.1.0"
+    "js-yaml": "^4.3.3"
   },
   "devDependencies": {
     "eslint": "^8.57.0",
