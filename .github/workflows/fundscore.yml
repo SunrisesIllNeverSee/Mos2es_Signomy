@@ -50,8 +50,8 @@ jobs:
         run: node bin/fundscore.js .. --json > fundscore-report.json
 
       - name: Post PR comment with Markdown report
-        # Dependabot runs get a read-only token, so the comment would fail there.
-        if: github.event_name == 'pull_request' && github.actor != 'dependabot[bot]'
+        # Dependabot and fork runs get a read-only token, so the comment would fail there.
+        if: github.event_name == 'pull_request' && github.actor != 'dependabot[bot]' && github.event.pull_request.head.repo.full_name == github.repository
         uses: actions/github-script@v7
         with:
           github-token: ${{ secrets.GITHUB_TOKEN }}
