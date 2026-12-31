@@ -172,6 +172,18 @@ To adjust CI behaviour, edit `.github/workflows/fundscore.yml` or add a `.fundsc
 
 ---
 
+## Benchmarks
+
+Benchmarks live in `bench/` and use [Vitest](https://vitest.dev/guide/features.html#benchmarking) with the [CodSpeed](https://codspeed.io) plugin. They cover the full `score()` pipeline on a small and a large generated repository, plus the file walk, rubric checks, text-quality heuristics, lens inference, and Markdown formatting.
+
+```bash
+npm run bench
+```
+
+On every pull request and push to `main`, `.github/workflows/codspeed.yml` (at the repository root) runs them in CodSpeed's CPU simulation mode and reports performance changes on the pull request.
+
+---
+
 ## Non-goals
 
 - No web UI.
