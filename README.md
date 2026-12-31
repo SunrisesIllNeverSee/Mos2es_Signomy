@@ -12,7 +12,7 @@
 
 ---
 
-![Status](https://img.shields.io/badge/Status-Funding_Stage-blue?style=flat-square) ![Platform](https://img.shields.io/badge/Platform-Live-brightgreen?style=flat-square) ![NAICS](https://img.shields.io/badge/NAICS-511210_Software_Publishers-lightgrey?style=flat-square) ![Patent](https://img.shields.io/badge/Patent-4_Patents_Pending-orange?style=flat-square) ![Trademark](https://img.shields.io/badge/Trademark-MO§ES™_IC_042-purple?style=flat-square) ![Preprint](https://img.shields.io/badge/Preprint-Zenodo_DOI-green?style=flat-square) ![License](https://img.shields.io/badge/License-All_Rights_Reserved-red?style=flat-square)
+![Status](https://img.shields.io/badge/Status-Funding_Stage-blue?style=flat-square) ![Platform](https://img.shields.io/badge/Platform-Live-brightgreen?style=flat-square) ![NAICS](https://img.shields.io/badge/NAICS-511210_Software_Publishers-lightgrey?style=flat-square) ![Patent](https://img.shields.io/badge/Patent-4_Patents_Pending-orange?style=flat-square) ![Trademark](https://img.shields.io/badge/Trademark-MO§ES™_IC_042-purple?style=flat-square) ![Preprint](https://img.shields.io/badge/Preprint-Zenodo_DOI-green?style=flat-square) ![License](https://img.shields.io/badge/License-All_Rights_Reserved-red?style=flat-square) [![CodSpeed](https://img.shields.io/endpoint?url=https://codspeed.io/badge.json)](https://app.codspeed.io/SunrisesIllNeverSee/Mos2es_Signomy?utm_source=badge)
 
 ---
 
