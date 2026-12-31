@@ -28,7 +28,8 @@ jobs:
       - name: Set up Node
         uses: actions/setup-node@v4
         with:
-          node-version: "20"
+          # The CodSpeed Node.js integration supports Node 22 and later.
+          node-version: "22"
           cache: npm
           cache-dependency-path: fundscore/package-lock.json
 
